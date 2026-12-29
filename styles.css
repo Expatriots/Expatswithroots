@@ -2861,3 +2861,95 @@ section {
 }
 
 
+
+
+/* ===== Homepage refresh (v2) - 2026-12-29 ===== */
+.v2-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.v2-narrow{max-width:820px;margin:0 auto;padding:0 24px;text-align:center}
+.v2-h2{margin:0 0 12px;font-size:2.3rem;line-height:1.2;color:#000080;text-align:center;font-weight:700}
+.v2-h2 span{color:#0000b3}
+.v2-sub{margin:0 auto 44px;max-width:640px;text-align:center;font-size:1.1rem;color:#555}
+.v2-btn{display:inline-block;padding:14px 28px;border-radius:8px;font-weight:600;font-size:1rem;text-align:center;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.v2-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.v2-btn-light{background:#fff;color:#000080}
+.v2-btn-outline{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.v2-btn-lg{padding:16px 36px}
+.v2-underline{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px;text-decoration-color:rgba(255,255,255,.45)}
+.v2-hero{background:#000080;color:#fff}
+.v2-hero-inner{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding:84px 24px 88px}
+.v2-hero-text{flex:1 1 480px;min-width:0}
+.v2-badge{display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:6px 16px;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.v2-hero h1{margin:22px 0 18px;font-size:3.1rem;line-height:1.12;font-weight:700;text-wrap:balance;color:#fff}
+.v2-lead{margin:0 0 32px;font-size:1.12rem;color:rgba(255,255,255,.88);max-width:540px}
+.v2-btns{display:flex;flex-wrap:wrap;gap:14px}
+.v2-statcard{flex:1 1 360px;min-width:0;background:#fff;border-radius:16px;padding:12px 28px}
+.v2-statrow{display:flex;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid #e6e6ee;color:#444;font-size:1rem}
+.v2-statrow:last-child{border-bottom:none}
+.v2-num{font-size:2.75rem;font-weight:700;color:#000080;min-width:96px;line-height:1.1}
+.v2-clients{background:#fff;border-bottom:1px solid #e6e6e6;padding:64px 0}
+.v2-clients .v2-h2{margin-bottom:32px}
+.v2-experts{background:#f5f6fb;padding:80px 0}
+.v2-grid{display:grid;gap:16px}
+.v2-grid-4{grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.v2-grid-3{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px}
+.v2-tile{background:#fff;border:1px solid #d6d9ef;border-radius:12px;padding:20px;display:flex;align-items:center;justify-content:center;min-height:64px}
+.v2-tile-border{padding:30px 16px}
+.v2-tile img{display:block;max-width:100%;object-fit:contain}
+.v2-co{height:64px}
+.v2-prog{height:56px}
+.v2-textlogo{font-size:1.4rem;font-weight:700;color:#000080}
+.v2-more{margin:28px 0 0;text-align:center;font-size:1.05rem;font-weight:600;color:#000080}
+.v2-offers{background:#fff;padding:88px 0}
+.v2-offers .v2-sub{margin-bottom:48px}
+.v2-card{background:#f9f9fc;border:1px solid #e6e6e6;border-radius:14px;padding:32px 28px}
+.v2-icon{width:48px;height:48px;border-radius:12px;background:#000080;margin-bottom:20px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.2rem}
+.v2-card h3{margin:0 0 10px;font-size:1.3rem;color:#000080}
+.v2-card p{margin:0;color:#555;font-size:1rem}
+.v2-vision{background:#f5f6fb;padding:72px 0}
+.v2-vision .v2-h2{margin-bottom:20px}
+.v2-statement{margin:0 0 36px;font-size:1.25rem;color:#333}
+.v2-quote{background:#fff;border-radius:14px;padding:32px 36px;text-align:left}
+.v2-quote p{margin:0 0 12px;font-size:1.05rem;font-style:italic;color:#444}
+.v2-attrib{text-align:right;color:#000080;font-weight:600}
+.v2-join{background:#000080;color:#fff;padding:88px 0}
+.v2-join .v2-h2{color:#fff;margin-bottom:16px}
+.v2-join .v2-lead{margin:0 auto 32px}
+.v2-note{margin:20px 0 0;font-size:.875rem;color:rgba(255,255,255,.8)}
+.v2-boxes{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:36px}
+.v2-box{flex:1 1 220px;border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:18px;display:flex;flex-direction:column}
+.v2-box strong{font-weight:600}
+.v2-box span{color:rgba(255,255,255,.85);font-size:.95rem}
+@media (max-width:768px){
+ .v2-h2{font-size:1.65rem}
+ .v2-sub{margin-bottom:28px;font-size:1rem}
+ .v2-hero-inner{padding:40px 20px 44px;gap:32px}
+ .v2-hero h1{font-size:2.1rem;margin:18px 0 14px}
+ .v2-lead{font-size:1rem;margin-bottom:24px}
+ .v2-btns{flex-direction:column}
+ .v2-statcard{padding:4px 20px}
+ .v2-statrow{padding:16px 0;gap:16px;font-size:.95rem}
+ .v2-num{font-size:2.1rem;min-width:72px}
+ .v2-clients{padding:40px 0}
+ .v2-clients .v2-h2{margin-bottom:24px}
+ .v2-grid-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .v2-tile{padding:12px}
+ .v2-tile-border{padding:24px 8px}
+ .v2-co{height:44px}
+ .v2-prog{height:44px}
+ .v2-textlogo{font-size:1.1rem}
+ .v2-experts{padding:52px 0}
+ .v2-offers{padding:56px 0}
+ .v2-offers .v2-sub{margin-bottom:28px}
+ .v2-card{padding:24px 20px}
+ .v2-vision{padding:48px 0}
+ .v2-statement{font-size:1.1rem}
+ .v2-quote{padding:22px 20px}
+ .v2-quote p{font-size:.95rem}
+ .v2-join{padding:56px 0}
+}
+
+/* For Companies header button: distinct gold accent so it stands out from Join Us */
+.nav-cta.nav-cta-companies{background:#FFC53D !important;color:#000080 !important;font-weight:700;box-shadow:0 2px 8px rgba(255,197,61,.45)}
+.nav-cta.nav-cta-companies:hover{background:#FFD066 !important;color:#000080 !important;box-shadow:0 4px 12px rgba(255,197,61,.55)}
+.nav-cta-companies i{margin-left:.35rem;font-size:.8em;transition:transform .2s}
+.nav-cta-companies:hover i{transform:translateX(3px)}

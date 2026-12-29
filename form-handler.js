@@ -31,11 +31,14 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-async function handleFormSubmit(event) {
+function handleFormSubmit(event) {
     event.preventDefault();
 
     const form = event.target;
     const submitButton = form.querySelector('button[type="submit"]');
+
+    if (!submitButton) return;
+
     const originalButtonText = submitButton.innerHTML;
 
     // Disable submit button and show loading state
@@ -45,19 +48,19 @@ async function handleFormSubmit(event) {
     // Collect form data
     const formData = {
         timestamp: new Date().toISOString(),
-        name: form.querySelector('#name').value.trim(),
-        position: form.querySelector('#position').value.trim(),
-        company: form.querySelector('#company').value.trim(),
+        name: form.querySelector('#name')?.value.trim() || '',
+        position: form.querySelector('#position')?.value.trim() || '',
+        company: form.querySelector('#company')?.value.trim() || '',
         accelerator: getAcceleratorValue(form),
-        email: form.querySelector('#email').value.trim(),
-        linkedin: form.querySelector('#linkedin').value.trim(),
-        whatsapp: form.querySelector('#whatsapp').value.trim(),
+        email: form.querySelector('#email')?.value.trim() || '',
+        linkedin: form.querySelector('#linkedin')?.value.trim() || '',
+        whatsapp: form.querySelector('#whatsapp')?.value.trim() || '',
         bottleneck: form.querySelector('input[name="bottleneck"]:checked')?.value || '',
-        challenges: form.querySelector('#challenges').value.trim(),
-        resources: form.querySelector('#resources').value.trim(),
-        tried: form.querySelector('#tried').value.trim(),
-        success: form.querySelector('#success').value.trim(),
-        consent: form.querySelector('#consent').checked
+        challenges: form.querySelector('#challenges')?.value.trim() || '',
+        resources: form.querySelector('#resources')?.value.trim() || '',
+        tried: form.querySelector('#tried')?.value.trim() || '',
+        success: form.querySelector('#success')?.value.trim() || '',
+        consent: form.querySelector('#consent')?.checked || false
     };
 
     // Validate required fields
@@ -68,28 +71,26 @@ async function handleFormSubmit(event) {
         return;
     }
 
-    try {
-        // Submit to Google Sheets
-        const response = await fetch(GOOGLE_SCRIPT_URL, {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: {
-                'Content-Type': 'application/json',
-            },
-            body: JSON.stringify(formData)
-        });
-
-        // Show success screen
-        showSuccessScreen();
-
-    } catch (error) {
-        console.error('Error submitting form:', error);
+    // Submit to Google Sheets
+    fetch(GOOGLE_SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData)
+    })
+    .then(() => {
+        // With no-cors mode, we assume success after a short delay
+        setTimeout(() => {
+            showSuccessScreen();
+        }, 1000);
+    })
+    .catch((error) => {
         showNotification('There was an error submitting your application. Please try again or contact us directly.', 'error');
-
-        // Re-enable submit button on error
         submitButton.disabled = false;
         submitButton.innerHTML = originalButtonText;
-    }
+    });
 }
 
 function showSuccessScreen() {
@@ -104,6 +105,7 @@ function showSuccessScreen() {
 
     // Show success screen
     const successScreen = document.getElementById('success-screen');
+
     if (successScreen) {
         successScreen.style.display = 'block';
 
@@ -114,6 +116,9 @@ function showSuccessScreen() {
         setTimeout(() => {
             successScreen.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }, 100);
+    } else {
+        // Fallback if success screen element not found
+        alert('Form submitted successfully! We will be in touch soon.');
     }
 }
 
@@ -122,7 +127,7 @@ function getAcceleratorValue(form) {
     if (!checkedRadio) return '';
 
     if (checkedRadio.value === 'Other') {
-        return form.querySelector('#accelerator-other-text').value.trim();
+        return form.querySelector('#accelerator-other-text')?.value.trim() || '';
     }
     return checkedRadio.value;
 }
