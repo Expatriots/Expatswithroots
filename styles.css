@@ -2879,7 +2879,7 @@ section {
 .v2-hero-inner{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding:84px 24px 88px}
 .v2-hero-text{flex:1 1 480px;min-width:0}
 .v2-badge{display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:6px 16px;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-.v2-hero h1{margin:22px 0 18px;font-size:3.1rem;line-height:1.12;font-weight:700;text-wrap:balance;color:#fff}
+.v2-hero h1{margin:22px 0 32px;font-size:3.1rem;line-height:1.12;font-weight:700;text-wrap:balance;color:#fff}
 .v2-lead{margin:0 0 32px;font-size:1.12rem;color:rgba(255,255,255,.88);max-width:540px}
 .v2-btns{display:flex;flex-wrap:wrap;gap:14px}
 .v2-statcard{flex:1 1 360px;min-width:0;background:#fff;border-radius:16px;padding:12px 28px}
@@ -2923,7 +2923,7 @@ section {
  .v2-h2{font-size:1.65rem}
  .v2-sub{margin-bottom:28px;font-size:1rem}
  .v2-hero-inner{padding:40px 20px 44px;gap:32px}
- .v2-hero h1{font-size:2.1rem;margin:18px 0 14px}
+ .v2-hero h1{font-size:2.1rem;margin:18px 0 24px}
  .v2-lead{font-size:1rem;margin-bottom:24px}
  .v2-btns{flex-direction:column}
  .v2-statcard{padding:4px 20px}
